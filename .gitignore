@@ -1,0 +1,7 @@
+*
+
+#Ignorar todo menos estos archivos
+!db_manager.py
+!main.py
+!requirements.txt
+!.gitignore

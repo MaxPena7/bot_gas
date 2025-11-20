@@ -1,0 +1,6 @@
+flask
+pyTelegramBotAPI
+opencv-python
+gpiozero
+spidev
+RPi.GPIO
